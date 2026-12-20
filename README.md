@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./github-banner.png" alt="Prem Chandu - Java Full Stack Developer" width="100%">
+<img src="./Prem%20Chandu%20banner%20v2.png" alt="Prem Chandu - Java Full Stack Developer" width="100%">
 
 <br><br>
 
