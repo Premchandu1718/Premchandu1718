@@ -19,12 +19,12 @@ Building real-world applications with Java, Spring Boot, React.js, and modern we
 
 ## About Me
 
-I'm **Prem Chandu**, a Computer Science student and Java Full Stack Developer passionate about developing practical software solutions.
+I'm **Prem Chandu**, a Java Full Stack Developer exploring the intersection of software engineering and Artificial Intelligence.
 
-- **Focus:** Full Stack Development and Backend Engineering
-- **Currently Learning:** Advanced Java, DSA, and Spring Boot
-- **Interests:** Scalable Applications, System Design, and AI
-- **Goal:** Software Development Engineer
+- **Core Skills:** Java, Spring Boot, React.js, REST APIs, and Database Management
+- **Learning & Exploring:** Spring AI, Generative AI, LLMs, and AI Integration
+- **Interested In:** Forward Deployed Engineering (FDE), AI Engineering, and System Design
+- **Career Vision:** Engineering intelligent applications that bridge real-world challenges and modern technology
 
 ---
 
@@ -36,7 +36,7 @@ I'm **Prem Chandu**, a Computer Science student and Java Full Stack Developer pa
 
 <img src="https://skillicons.dev/icons?i=java,js&theme=dark" alt="Java and JavaScript">
 
-Java • JavaScript • SQL
+Java • JavaScript 
 
 <br>
 
